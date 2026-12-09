@@ -1,0 +1,30 @@
+{
+  "name": "commission-engine-backend",
+  "version": "1.0.0",
+  "description": "Backend API for custom hand-painted clothing commissions and order lifecycle management",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "express",
+    "prisma",
+    "supabase",
+    "commission-engine"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^7.10.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0"
+  },
+  "devDependencies": {
+    "prisma": "^8.0.0-rc.42"
+  }
+}
