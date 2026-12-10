@@ -1,0 +1,11 @@
+{
+  "name": "commission-engine-phase-1",
+  "version": "1.0.0",
+  "description": "Phase 1 feature implementation using shared packages from ../../backend",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --import ../../backend/resolve.mjs src/server.js",
+    "dev": "node --watch --import ../../backend/resolve.mjs src/server.js"
+  }
+}
